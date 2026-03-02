@@ -1,0 +1,47 @@
+﻿@page
+@model razor_app_1.Pages.Products.CreateModel
+@{
+}
+
+<h1>Create Product</h1>
+<div class="text-danger" asp-validation-summary="All"></div>
+<form class="row g-3" enctype="multipart/form-data" method="post">
+    <div class="col-md-3">
+        <label asp-for="Product.Name"></label>
+        <input asp-for="Product.Name" class="form-control" />
+        <span asp-validation-for="Product.Name"></span>
+    </div>
+
+
+
+
+
+    <div class="col-md-3">
+
+        <label asp-for="Product.Price"></label>
+        <input asp-for="Product.Price" class="form-control" />
+        <span asp-validation-for="Product.Price"></span>
+    </div>
+    <div class="col-md-3">
+        <label asp-for="Product.Description"></label>
+        <input asp-for="Product.Description" class="form-control" />
+        <span asp-validation-for="Product.Description"></span>
+    </div>
+    <div class="col-md-3">
+        <label asp-for="Product.Upload"></label>
+        <input asp-for="Product.Upload" class="form-control" />
+        <span asp-validation-for="Product.Upload"></span>
+    </div>
+    <div class="col-md-3">
+        <label asp-for="Product.Category"></label>
+        <select asp-for="Product.Category" class="form-control">
+            <option value="">اختر القسم</option>
+            <option value="قسم1" selected>قسم1</option>
+        </select>
+        <span asp-validation-for="Product.Category"></span>
+    </div>
+   
+    <button type="submit" class="btn btn-primary"> حفظ</button>
+
+
+</form>
